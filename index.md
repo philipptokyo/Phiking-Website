@@ -4,8 +4,8 @@ Stand: 5. Dezember 2026
 
 ## Verantwortlicher und Kontakt
 
-Philipp Schrock
-Deutschland
+Philipp Schrock<br>
+Deutschland<br>
 [Philipp.Schrock@iCloud.com](mailto:Philipp.Schrock@iCloud.com)
 
 ## Aufzeichnung und Speicherung deiner Tracks
