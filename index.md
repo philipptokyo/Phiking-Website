@@ -5,9 +5,7 @@ Stand: 5. Dezember 2026
 ## Verantwortlicher und Kontakt
 
 Philipp Schrock
-
 Deutschland
-
 [Philipp.Schrock@iCloud.com](mailto:Philipp.Schrock@iCloud.com)
 
 ## Aufzeichnung und Speicherung deiner Tracks
@@ -22,7 +20,7 @@ Phiking speichert die Tracks, Tracknamen, Sammlungen und Einstellungen auf dem G
 
 Die Watch-App überträgt abgeschlossene Tracks einschließlich ihrer Messpunkte und vorhandener Diagnoseprotokolle über Apples WatchConnectivity an das gekoppelte iPhone. Bis das iPhone die Übernahme bestätigt, bleibt eine Kopie auf der Watch. Nach der Bestätigung entfernt Phiking diese Kopie. Die Apps tauschen auch Einstellungen zum Trainingstyp und zum Speichern in Health aus.
 
-Für die Aufzeichnung führt Phiking auf der Watch zusätzlich eine lokale Arbeitsdatei mit dem Diagnoseprotokoll. Diese Datei kann nach dem Löschen des Tracks noch auf der Watch liegen. Phiking setzt sie beim Start der nächsten Aufnahme zurück.
+Für die Aufzeichnung führt Phiking auf der Watch zusätzlich eine lokale Arbeitsdatei mit dem Diagnoseprotokoll. Nach dem erfolgreichen Speichern des Protokolls im abgeschlossenen Track löscht Phiking diese Arbeitsdatei. Wenn das Speichern fehlschlägt, bleibt sie für den nächsten Versuch verfügbar.
 
 ## Optionale iCloud-Synchronisierung
 
